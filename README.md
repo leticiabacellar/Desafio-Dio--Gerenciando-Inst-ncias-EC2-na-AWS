@@ -113,15 +113,15 @@ Documentar o processo reforçou meu aprendizado e consolidou mais um passo no me
   
 🚀 “Aprendizado constante é o combustível da evolução.”
 
+
 ### **💡 Como usar no GitHub**
 
-
-1 - Abra seu perfil no GitHub
-2 - Crie um novo repositório com o nome: desafio-ec2-dio
-3 - Dentro dele, clique em “Add file” → “Create new file”
-4 - Nomeie o arquivo como README.md
-5 - Cole todo o conteúdo acima
-6 - Clique em “Commit changes” para salvar
-
+1. Abra seu perfil no [GitHub](https://github.com/)  
+2. Crie um novo repositório com o nome: `desafio-ec2-dio`  
+3. Dentro do repositório, clique em **“Add file” → “Create new file”**  
+4. Nomeie o arquivo como `README.md`  
+5. Cole **todo o conteúdo acima**  
+6. Clique em **“Commit changes”** para salvar  
 
 Pronto 🎉 — seu repositório vai aparecer formatado, colorido e profissional no GitHub!
+
