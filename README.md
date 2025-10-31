@@ -108,8 +108,9 @@ Durante o processo, realizei prints das etapas principais e salvei na pasta /ima
 Este desafio foi uma excelente oportunidade para colocar em prática os conceitos de computação em nuvem e entender como o Amazon EC2 permite gerenciar servidores virtuais com agilidade, segurança e escalabilidade.
 Documentar o processo reforçou meu aprendizado e consolidou mais um passo no meu portfólio técnico.
 
-👩‍💻 Autora: Leticia Bacellar Marçal
-📅 Bootcamp Santander AWS Cloud – DIO
+- 👩‍💻 Autora: Leticia Bacellar Marçal
+- 📅 Bootcamp Santander AWS Cloud – DIO
+  
 🚀 “Aprendizado constante é o combustível da evolução.”
 
 ### **💡 Como usar no GitHub**
